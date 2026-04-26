@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CCTV SURVEILLANCE — CONTROL ROOM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&family=Barlow+Condensed:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      :root {
+        --bg-base: #0a0a0a;
+        --bg-surface: #111111;
+        --bg-elevated: #181818;
+        --border: #222222;
+        --border-bright: #333333;
+        --text-primary: #e8e8e8;
+        --text-secondary: #888888;
+        --text-muted: #444444;
+        --accent: #d97706;
+        --accent-dim: #92400e;
+        --online: #16a34a;
+        --offline: #dc2626;
+        --warn: #ca8a04;
+        --font-mono: 'IBM Plex Mono', monospace;
+        --font-display: 'Barlow Condensed', sans-serif;
+      }
+      html, body, #root { height: 100%; width: 100%; }
+      body {
+        background: var(--bg-base);
+        color: var(--text-primary);
+        font-family: var(--font-mono);
+        font-size: 13px;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+      }
+      ::-webkit-scrollbar { width: 4px; height: 4px; }
+      ::-webkit-scrollbar-track { background: var(--bg-base); }
+      ::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 2px; }
+      * { scrollbar-width: thin; scrollbar-color: var(--border-bright) var(--bg-base); }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
